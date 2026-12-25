@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CoyoteHub 群控台</string>
+    <string name="service_channel_name">蓝牙群控常驻服务</string>
+    <string name="service_channel_desc">保持多台郊狼与配件的 100ms 实时通信</string>
+    <string name="emergency_stop">全局急停</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Silicon Labs CP210x (ESP32 dev boards) -->
+    <usb-device vendor-id="4292" product-id="60000" />
+    <usb-device vendor-id="4292" product-id="60016" />
+    <!-- WCH CH340 / CH343 / CH9102 (ESP32 boards) -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="6790" product-id="21972" />
+    <usb-device vendor-id="6790" product-id="21971" />
+    <!-- Espressif native USB JTAG/Serial (ESP32-S3 / C3 / C6) -->
+    <usb-device vendor-id="12346" />
+    <!-- Nordic nRF52840 USB CDC -->
+    <usb-device vendor-id="6421" />
+</resources>

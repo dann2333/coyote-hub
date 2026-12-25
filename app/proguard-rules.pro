@@ -1,0 +1,3 @@
+-keep class kotlinx.serialization.** { *; }
+-keep class com.coyotehub.app.data.** { *; }
+-keep class com.coyotehub.app.waveform.** { *; }
